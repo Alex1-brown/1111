@@ -120,3 +120,8 @@ The validation workflow also compares summer Landsat 8/9 Collection 2 Level-2 ND
 The repository now includes a local NetCDF ingestion adapter for NASA GPM IMERG Final Daily V07 (`GPM_3IMERGDF`). It validates the `precipitation` variable in mm/day, the `precipitation_cnt` half-hour completeness count, optional `randomError`, coordinate-grid consistency, UTC dates, source metadata, and SHA-256 provenance. It normalizes NetCDF dimension order and exports per-pixel annual coverage. Annual totals are emitted only when every calendar day is valid; incomplete years are not extrapolated.
 
 Run `python -m science_core.gpm_imerg --status` to check whether Earthdata credentials appear to be configured. This is a presence check, not authentication. The adapter does not bypass Earthdata Login and does not download remote granules; use the GES DISC subset interface to obtain local spatial/temporal NetCDF files, then run `python -m science_core.gpm_imerg --input-dir path/to/gpm_subset`. See [GPM_IMERG.md](GPM_IMERG.md). **No GPM observations or GPM trend results are currently included in the project.**
+
+
+## Project status (Russian)
+
+See [PROJECT_STATUS_RU.md](PROJECT_STATUS_RU.md) for the current verified capabilities, scientific limitations, and the remaining release checks. The project is a working research prototype; it is not yet a fully validated scientific product or a phone-native analysis app.
